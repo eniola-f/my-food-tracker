@@ -1,0 +1,21 @@
+{
+  "id": "./",
+  "name": "Food and symptom tracker",
+  "short_name": "Food tracker",
+  "description": "Log what you eat and how you feel, and see what goes together.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FFFFFF",
+  "theme_color": "#FFFFFF",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Add food", "url": "./#food", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Add symptom", "url": "./#symptom", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] }
+  ]
+}
